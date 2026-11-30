@@ -1,6 +1,6 @@
 //  Exceeding Requirements I choose to make sure no random prompts/questions 
 // are selected until they have all been used at least once in that session.
-// they are located in listingactivity and reflectionactivity. 
+// They are located in listingactivity and reflectionactivity. 
 using System;
 
 class Program
