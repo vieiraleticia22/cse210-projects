@@ -1,0 +1,29 @@
+Polymorphism allows objects from different classes 
+to be treated as objects of the same base class while 
+still performing their own specific behaviors.
+
+One important benefit of polymorphism is that it makes
+code more flexible, reusable, and easier to maintain. 
+Instead of writing separate code for every type of object, 
+we can use a common base class and allow each derived class
+to implement its own behavior. This also makes it easier to 
+add new types without having to rewrite the entire program.
+
+In my Eternal Quest project, I applied polymorphism by
+creating a base class called Goal and three derived classes: 
+SimpleGoal, EternalGoal, and ChecklistGoal. Each class implements 
+the RecordEvent() method differently. For example, a Simple Goal can 
+only be completed once, an Eternal Goal can be recorded multiple times, 
+and a Checklist Goal keeps track of how many times it has been completed.
+
+Here is an example from my GoalManager class:
+
+        Goal goal = _goals[index];
+
+        goal.RecordEvent();
+
+        _score += goal.GetPoints();
+
+The variable goal has the base class type Goal, but the actual object can be a 
+SimpleGoal, EternalGoal, or ChecklistGoal. When RecordEvent() is called, C# automatically 
+executes the correct implementation based on the actual object type.
