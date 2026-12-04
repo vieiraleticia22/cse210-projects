@@ -1,0 +1,3 @@
+1050
+SimpleGoal|Run a marathon|Complete a marathon|1000|True
+ChecklistGoal|Attend the temple|Visit the temple|50|3|500|1
