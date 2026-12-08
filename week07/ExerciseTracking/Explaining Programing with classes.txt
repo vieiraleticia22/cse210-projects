@@ -1,0 +1,62 @@
+The Four Principles of Programming with Classes
+
+     1. Abstraction
+
+        Abstraction is the principle of simplifying complex programs by
+        hiding unnecessary details and showing only the important information
+        or functionality to the user. It allows programmers to focus on what an 
+        object does instead of how it performs its tasks.
+
+        In my Shape program, I used abstraction by creating a base `Shape` class with 
+        a `GetArea()` method. The method provides a common way to calculate the area of 
+        different shapes, while each specific shape, such as a square, rectangle, or circle, has its own calculation.
+
+        Using abstraction makes the program more flexible because I can add new types of shapes 
+        without changing how the rest of the program requests their area. The main program does 
+        not need to understand the mathematical details of every shape. It only needs to call the 
+        appropriate method.
+
+    2. Encapsulation
+
+        Encapsulation is the principle of protecting an object's internal data by controlling how 
+        other parts of the program access and modify it. It keeps data and the methods that work with 
+        that data together inside a class.
+
+        In my Journal program, I used encapsulation by keeping the list of journal entries inside the 
+        `Journal` class. The entries were stored in a private member variable called `_entries`. Instead of 
+        allowing other parts of the program to modify the list directly, I used methods such as adding, displaying, 
+        saving, and loading entries.
+
+        This makes the program more flexible because I can change how journal entries are stored or managed without 
+        affecting the rest of the program. Other classes only need to interact with the methods provided by the Journal class. 
+        This also helps prevent accidental changes to important data.
+
+    3. Inheritance
+
+        Inheritance is the principle that allows one class to receive attributes and methods from another class. 
+        It helps programmers reuse existing code and create specialized classes without repeating the same functionality.
+
+        In my Exercise Tracking program, I used inheritance by creating a general `Activity` class and specialized 
+        classes for Running, Cycling, and Swimming. The base class contains shared information, such as the date and 
+        duration of an activity. Each specific activity class inherits these attributes and adds its own information and calculations.
+
+        Inheritance makes the program more flexible because if I need to add another activity, such as walking or 
+        weightlifting, I can create a new class that inherits from the existing `Activity` class. I can reuse the 
+        common functionality and only add the features specific to the new activity. This reduces duplicated code and makes 
+        future updates easier.
+
+    4. Polymorphism
+
+        Polymorphism means "many forms." In object-oriented programming, it allows different classes to use the same method name
+        but provide their own specific implementations. This makes it possible to work with different types of objects through a 
+        common interface.
+
+        In my Eternal Quest program, I used polymorphism by creating a general `Goal` class and specialized classes for Simple Goals, 
+        Eternal Goals, and Checklist Goals. Each type of goal has its own behavior, but they share common methods and properties from 
+        the base class. For example, each goal can be recorded, but the way it handles completion and points can be different depending 
+        on its type.
+
+        Polymorphism makes the program more flexible because I can introduce new types of goals without having to rewrite the entire program. 
+        A new goal class can implement its own behavior while still working with the existing goal system. This makes the program easier 
+        to expand, maintain, and improve.
+
